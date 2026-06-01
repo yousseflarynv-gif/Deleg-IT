@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Lock - rounded, rotated 90° clockwise -->
+  <g transform="translate(24, 24)">
+    <g transform="rotate(90)">
+      <!-- Shackle -->
+      <path d="M-8 -2V-8C-8 -15 -4.5 -20 0 -20C4.5 -20 8 -15 8 -8V-2" stroke="#111827" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <!-- Body -->
+      <rect x="-13" y="-2" width="26" height="22" rx="7" fill="#111827"/>
+      <!-- Keyhole -->
+      <circle cx="0" cy="7" r="3.5" fill="white"/>
+      <rect x="-1.5" y="9" width="3" height="6" rx="1.5" fill="white"/>
+    </g>
+  </g>
+</svg>

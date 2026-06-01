@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+
+# Environment files
+backend/.env
+
+# Database
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Uploads
+backend/uploads/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files not needed for deployment
+*.pptx
+*.docx
+*.jpeg
+*.png
+!frontend/public/**
+!frontend/src/assets/**

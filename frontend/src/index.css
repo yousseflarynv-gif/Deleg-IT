@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tan: #5c2434;
+  --color-tan-light: #7a3347;
+  --color-tan-dark: #3d1823;
+  --color-plum: #f5f0e8;
+  --color-plum-dark: #ebe4d8;
+  --color-cream: #c4b49a;
+  --color-cream-light: #d4c7b0;
+  --color-cream-dark: #a89878;
+
+  --font-sans: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-display: 'Nunito', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-plum text-gray-900 font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "deleg-it",
+  "version": "1.0.0",
+  "description": "Deleg-IT - Professionnaliser l'administration étudiante",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build && cd ../backend && npm run build",
+    "start": "cd backend && node dist/index.js"
+  }
+}
